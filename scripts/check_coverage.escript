@@ -9,7 +9,8 @@
     "_build/test/cover/proper.coverdata"
 ]).
 -define(MODULES, [
-    hoopdb
+    hoopdb_app,
+    hoopdb_sup
 ]).
 
 -define(AMENDED, #{}).
