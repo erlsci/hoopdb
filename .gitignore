@@ -21,3 +21,4 @@ rebar3.crashdump
 /workbench
 /.claude
 /priv/ai
+/doc

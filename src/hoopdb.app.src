@@ -10,5 +10,9 @@
     {env, []},
     {modules, []},
     {licenses, ["Apache-2.0"]},
-    {links, []}
+    {exclude_paths, ["priv"]},
+    {links, [
+        {"GitHub", "https://github.com/erlsci/hoopdb"},
+        {"Hex", "https://hex.pm/packages/hoopdb"}
+    ]}
 ]}.
